@@ -1,0 +1,8 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: macos-26
+    timeout-minutes: 6
+    steps:
+      - run: uname -a && sw_vers
