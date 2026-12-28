@@ -1,0 +1,13 @@
+name: probes
+on: workflow_dispatch
+jobs:
+  i13:
+    runs-on: macos-13
+    timeout-minutes: 5
+    steps:
+      - run: uname -m && sw_vers
+  i15:
+    runs-on: macos-15-intel
+    timeout-minutes: 5
+    steps:
+      - run: uname -m && sw_vers
